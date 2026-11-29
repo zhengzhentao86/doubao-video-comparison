@@ -4,9 +4,8 @@
 
 > 一句话：你给它一堆好视频和差视频，它帮你找出「为什么好、为什么差」，然后给你一套照着拍就能爆的模板。
 
-> 📢 **抖音电商认证讲师 郑镇涛 免费开源**
-> AI 学习、skill 使用问题咨询镇涛老师助理：7838053（微信）
-> AI 电商知识库：https://bvvp9yto7k.feishu.cn/wiki/ZIbrwShfkirvVok3hIHcUz5nnTc
+> 📢 由抖音电商认证讲师郑镇涛免费开源-联系小助理7838053（微信）学习 AI 电商
+> AI 电商知识库：[AI+电商实战经验分享（11月最新版）](https://bvvp9yto7k.feishu.cn/wiki/ZIbrwShfkirvVok3hIHcUz5nnTc)
 
 ---
 

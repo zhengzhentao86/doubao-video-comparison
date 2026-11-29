@@ -89,7 +89,6 @@
 
 ## 六、来源与联系
 
-- 抖音电商认证讲师 **郑镇涛** 免费开源
-- AI 学习、skill 使用问题咨询镇涛老师助理：**7838053**（微信）
-- AI 电商知识库：https://bvvp9yto7k.feishu.cn/wiki/ZIbrwShfkirvVok3hIHcUz5nnTc
+- 由抖音电商认证讲师郑镇涛免费开源-联系小助理7838053（微信）学习 AI 电商
+- AI 电商知识库：[AI+电商实战经验分享（11月最新版）](https://bvvp9yto7k.feishu.cn/wiki/ZIbrwShfkirvVok3hIHcUz5nnTc)
 - 源码仓库：https://github.com/zhengzhentao86/doubao-video-comparison
