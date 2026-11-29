@@ -373,6 +373,12 @@ python3 scripts/cmm_decompose.py --input ./cmm_out/videos_scored.json --out ./cm
 
 **总原则：行动指引在前，数据论证在后。** 第一屏必须是"下一批素材能直接照做的东西"。
 
+**报告版式硬约束（跨平台强制，Codex / Claude / WorkBuddy 等任何执行环境产出必须一致）：**
+
+- 必须以 [assets/report-template.html](assets/report-template.html) 为**唯一样式来源**：复制后只替换占位内容、按 HTML 注释整体复制规律卡/差异卡/表格行/分镜格；禁止修改 `<style>`、配色、字体、圆角、间距与 class 名，禁止自造组件或写内联样式，禁止引用任何外部 CSS/JS/字体/CDN，报告必须断网可打开。
+- 填充规则、设计 token、组件清单与交付前自检，统一遵照 [references/report-style-guide.md](references/report-style-guide.md)，交付前逐条过自检清单。
+- 好组行只能用 `class="good"`、差组行只能用 `class="bad"`；模式二/三的可选区块按模板注释启用或整块删除，删区块不动样式；数据缺失写"待补充"，不得留占位符残留。
+
 1. **Hero**：标题 + 样本摘要（好组 N / 差组 N / 本次玩法 一或二或三 / 判据）+ 一句阅读指引。
 2. **行动指引区（前半）**
    - A. 爆款规律（3-5 条铁律，每条配正反例）
@@ -490,6 +496,8 @@ open('./cmm_out/category_insight.json','w').write(urllib.request.urlopen(req).re
 
 ## 参考文件
 
+- `assets/report-template.html`：HTML 复盘报告**唯一样式模板**（统一版式 v1，禁止改样式，复制填数据）
+- `references/report-style-guide.md`：跨平台统一版式规范、设计 token、组件清单与交付自检
 - `references/comparison-framework.md`：对比维度清单、标签定义、报告结构模板、反模式禁令。
 - `references/chanmama-collection.md`：蝉妈妈采集与拆解的接口配方、字段映射、判据实现细节、踩坑清单。
 - `references/doudian-compass-collection.md`：抖店罗盘的页面识别、登录引导、两个采集面、字段映射、坑清单、学员话术。
