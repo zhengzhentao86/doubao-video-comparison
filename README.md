@@ -1,45 +1,20 @@
-# 多视频对比复盘 Skill（S6）· Video Comparison & Content Template Mining Skill
+# 多视频对比复盘 S6｜批量视频分析、千川素材复盘与爆款规律提取
 
-![license](https://img.shields.io/badge/license-MIT-green)
-![skill](https://img.shields.io/badge/skill-S6-blue)
-![platforms](https://img.shields.io/badge/works%20with-Doubao%20%7C%20Claude%20Code%20%7C%20Codex-8A5CF6)
-![lang](https://img.shields.io/badge/lang-%E4%B8%AD%E6%96%87%20%7C%20English-orange)
+Compare short video ads and extract reusable creative patterns · [English](README_EN.md) · [郑镇涛 AI 电商技能库](https://zhengzhentao86.github.io/ai-ecommerce-skills/)
 
-> **一句话**：给一批好视频 + 一批差视频，它逐秒抽帧做 AB 对比，找出「好视频普遍有、差视频普遍没有」的规律，沉淀成可直接照着拍的爆款模板，输出 HTML 复盘报告。
+> A 组是跑量素材，B 组是低消耗素材。对比开头和产品出场时间，找反例，再给一条下轮测试方案。
 
-> **In one line (EN)**: Feed it a batch of winning and losing short videos. It extracts frames second by second, diffs the two groups, mines the patterns that winners share and losers lack, then turns them into a shoot-ready template and an HTML review report.
+**输出示例（教学演示）**　示例中 A 组 4 条有 3 条前三秒展示开盖，B 组 4 条只有 1 条。反例 A4 先展示场景也能跑量。把“动作前置”作为待验证假设，用同一条母片只改开场，固定人群与预算再测。低消耗不等于低转化。
 
-**关键词 / Keywords**：视频对比复盘、短视频 AB 对比、爆款规律、爆款模板、内容模板沉淀、素材复盘、千川素材优化、抖音电商、短视频内容策略、蝉妈妈、抖店罗盘、豆包 Skill、Claude Code Skill、Codex Skill、AI Agent Skill、video comparison, A/B video testing, creative review, ad creative analysis, winning pattern mining, template extraction, Douyin video analysis, TikTok video analysis, frame-by-frame comparison, e-commerce creative strategy, Chanmama, multimodal video understanding, HTML report
+**准备材料**　同口径的两组视频及分组依据，或带链接和指标的表格。自备素材无需蝉妈妈。抽帧需 FFmpeg，平台数据另需授权。
 
-| 项目 / Item | 说明 / Detail |
-|---|---|
-| 适用平台 / Works with | 豆包（Doubao）、Claude Code、Codex，以及任意支持 `SKILL.md` 的 AI Agent |
-| 输入 / Input | 视频链接 / 本地视频 / 飞书表格 / Excel / 文档；可选蝉妈妈 Key、抖店罗盘登录态 |
-| 输出 / Output | 自包含 HTML 复盘报告：爆款规律 + 可复制模板 + 必做/避坑清单 + 视频生成提示词 + 发布前检查清单 |
-| 耗时 / Time | 10–15 分钟（10 条以上视频） |
-| 依赖 / Requires | 联网 + `ffmpeg`；蝉妈妈/罗盘为增强项，不装也能用玩法一 |
-| 门槛 / For | 不用懂分析方法、不用做表格、不用懂 AI |
-
-**三种玩法 / Three modes**：① 自备素材 AB 复盘（不依赖蝉妈妈）｜② 大盘自采（只给品类，看同行怎么拍）｜③ 双轨对照（行业爆款 vs 自家素材，差距清单）
-
----
-
-## 30 秒安装 / Install in 30 seconds
+[下载完整安装包](https://github.com/zhengzhentao86/doubao-video-comparison/releases/latest/download/doubao-video-comparison.zip) · [安装指南](docs/INSTALLATION.md) · [使用案例](docs/EXAMPLES.md) · [常见问题](docs/FAQ.md) · [场景选择](docs/USE-CASES.md)
 
 ```bash
-git clone https://github.com/zhengzhentao86/doubao-video-comparison.git
-# 把整个 doubao-video-comparison 文件夹放进你的 skills 目录即可（豆包 / Claude Code / Codex 通用）
+npx skills add zhengzhentao86/doubao-video-comparison
 ```
 
-装好后直接说：
-
-```
-用视频对比复盘，分析一下这批视频，找出好视频和差视频的差异，沉淀出内容模板。
-```
-
-> 如果这个 Skill 帮到你，点个 ⭐ Star 是最好的支持；想系统学 AI 电商，看文末知识库。
-
----
+[问问镇涛](https://github.com/zhengzhentao86/wenwen-zhentao) · [短视频诊断 S5](https://github.com/zhengzhentao86/doubao-video-diagnosis)
 
 ## 仓库里有什么 / What's inside
 
