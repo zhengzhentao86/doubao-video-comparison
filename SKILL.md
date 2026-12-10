@@ -1,6 +1,6 @@
 ---
 name: doubao-video-comparison
-description: 多视频对比复盘与爆款内容模板沉淀，三种玩法并存、蝉妈妈只是增强不是替代：①自备素材复盘（不依赖蝉妈妈）——用户给飞书表格/Excel/文档/视频链接/本地视频文件，用逐秒抽帧+镜头检测做自身素材的 AB 复盘；②大盘自采——只给品类/产品，从蝉妈妈找优质与劣质视频并输出品类洞察；③双轨对照——用蝉妈妈的大盘爆款对比自家视频，指出差在哪一条、给出逐条优化建议。三种玩法都产出"模板先行"的 HTML 复盘报告。
+description: 多视频对比复盘与爆款内容模板沉淀，三种玩法并存、蝉妈妈只是增强不是替代：①自备素材复盘（不依赖蝉妈妈）——用户给飞书表格/Excel/文档/视频链接/本地视频文件，用逐秒抽帧+镜头检测做自身素材的 AB 复盘；②大盘自采——只给品类/产品，从蝉妈妈找优质与劣质视频并输出品类洞察；③双轨对照——用蝉妈妈的大盘爆款对比自家视频，指出差在哪一条、给出逐条优化建议。三种玩法都产出"模板先行"的 HTML 复盘报告。 English triggers: video comparison, compare these videos, A/B creative review, winning patterns mining, template extraction, ad creative analysis.
 ---
 
 # 多视频对比复盘（S6）

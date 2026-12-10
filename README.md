@@ -1,4 +1,63 @@
-# 视频对比复盘助手 · 使用说明
+# 多视频对比复盘 Skill（S6）· Video Comparison & Content Template Mining Skill
+
+![license](https://img.shields.io/badge/license-MIT-green)
+![skill](https://img.shields.io/badge/skill-S6-blue)
+![platforms](https://img.shields.io/badge/works%20with-Doubao%20%7C%20Claude%20Code%20%7C%20Codex-8A5CF6)
+![lang](https://img.shields.io/badge/lang-%E4%B8%AD%E6%96%87%20%7C%20English-orange)
+
+> **一句话**：给一批好视频 + 一批差视频，它逐秒抽帧做 AB 对比，找出「好视频普遍有、差视频普遍没有」的规律，沉淀成可直接照着拍的爆款模板，输出 HTML 复盘报告。
+
+> **In one line (EN)**: Feed it a batch of winning and losing short videos. It extracts frames second by second, diffs the two groups, mines the patterns that winners share and losers lack, then turns them into a shoot-ready template and an HTML review report.
+
+**关键词 / Keywords**：视频对比复盘、短视频 AB 对比、爆款规律、爆款模板、内容模板沉淀、素材复盘、千川素材优化、抖音电商、短视频内容策略、蝉妈妈、抖店罗盘、豆包 Skill、Claude Code Skill、Codex Skill、AI Agent Skill、video comparison, A/B video testing, creative review, ad creative analysis, winning pattern mining, template extraction, Douyin video analysis, TikTok video analysis, frame-by-frame comparison, e-commerce creative strategy, Chanmama, multimodal video understanding, HTML report
+
+| 项目 / Item | 说明 / Detail |
+|---|---|
+| 适用平台 / Works with | 豆包（Doubao）、Claude Code、Codex，以及任意支持 `SKILL.md` 的 AI Agent |
+| 输入 / Input | 视频链接 / 本地视频 / 飞书表格 / Excel / 文档；可选蝉妈妈 Key、抖店罗盘登录态 |
+| 输出 / Output | 自包含 HTML 复盘报告：爆款规律 + 可复制模板 + 必做/避坑清单 + 视频生成提示词 + 发布前检查清单 |
+| 耗时 / Time | 10–15 分钟（10 条以上视频） |
+| 依赖 / Requires | 联网 + `ffmpeg`；蝉妈妈/罗盘为增强项，不装也能用玩法一 |
+| 门槛 / For | 不用懂分析方法、不用做表格、不用懂 AI |
+
+**三种玩法 / Three modes**：① 自备素材 AB 复盘（不依赖蝉妈妈）｜② 大盘自采（只给品类，看同行怎么拍）｜③ 双轨对照（行业爆款 vs 自家素材，差距清单）
+
+---
+
+## 30 秒安装 / Install in 30 seconds
+
+```bash
+git clone https://github.com/zhengzhentao86/doubao-video-comparison.git
+# 把整个 doubao-video-comparison 文件夹放进你的 skills 目录即可（豆包 / Claude Code / Codex 通用）
+```
+
+装好后直接说：
+
+```
+用视频对比复盘，分析一下这批视频，找出好视频和差视频的差异，沉淀出内容模板。
+```
+
+> 如果这个 Skill 帮到你，点个 ⭐ Star 是最好的支持；想系统学 AI 电商，看文末知识库。
+
+---
+
+## 仓库里有什么 / What's inside
+
+| 文件 / File | 作用 / Purpose |
+|---|---|
+| `SKILL.md` | 技能主文件：三种玩法路由、样本量硬约束、逐秒抽帧对比流程 |
+| `USAGE.md` | 详细使用说明（选玩法、给素材、看报告） |
+| `references/comparison-framework.md` | 好差对比维度与分析框架 |
+| `references/chanmama-collection.md` | 蝉妈妈数据采集口径 |
+| `references/doudian-compass-collection.md` | 抖店罗盘采集口径 |
+| `references/report-style-guide.md` | 报告填充规则与交付自检 |
+| `assets/report-template.html` | 跨平台统一 HTML 报告模板（只填数据不改样式） |
+| `scripts/cmm_collect.py` / `cmm_decompose.py` | 蝉妈妈采集与拆解 |
+| `scripts/compass_normalize.py` | 抖店罗盘数据归一化 |
+| `scripts/local_frames.py` | 本地逐秒抽帧 + 镜头检测 |
+| `scripts/usage_counter.py` | 使用计数与开源播报（只记次数，不上传任何内容） |
+
+---
 
 > 📖 安装后请先读完这份说明（或在线版：https://bvvp9yto7k.feishu.cn/docx/ZPQadJdxPoSQ8Px7AwWcQZi5nrf），选对玩法再开工。
 
@@ -227,3 +286,50 @@
 - 所有 HTML 报告都由 `assets/report-template.html` 固定生成：**只填数据，不改样式**（配色、字体、圆角、间距、class 全部锁定），不引用任何外部资源，断网即可打开。
 - 无论使用豆包、Codex、Claude 还是 WorkBuddy，同一份 Skill 产出的报告版式完全一致；填充规则与交付自检见 `references/report-style-guide.md`。
 
+
+---
+
+## 同系列 Skill / Related skills
+
+| 代号 | 作用 | 仓库 |
+|---|---|---|
+| S6 多视频对比复盘 | 拆一堆好差视频，沉淀爆款模板（本仓库） | https://github.com/zhengzhentao86/doubao-video-comparison |
+| S5 单视频诊断 | 拆一条，学结构 | https://github.com/zhengzhentao86/doubao-video-diagnosis |
+| 爆款复刻 | 把爆款反推成视频生成提示词 | https://github.com/zhengzhentao86/doubao-reverse-video-prompt |
+| S1–S4 内容策略 | 卖点转买点 → 挖人群 → 挖场景 → 策略组合 | https://github.com/zhengzhentao86/douyin-content-strategy-skill |
+
+---
+
+## FAQ
+
+**Q：只有 3 条视频能用吗？**
+A：结论会不可靠。硬要求：好组 ≥5 条、差组 ≥5 条，合计 ≥10 条。
+
+**Q：没有蝉妈妈能跑吗？**
+A：能。玩法一只需要你自己的视频和大致好差分组；蝉妈妈、抖店罗盘只是把「跟行业比」这一层补上。
+
+**Q：好差分组怎么定？**
+A：给 ROI / 成交成本 / 消耗，它按数据排序自动分组；没有数据就人工标，或说「按播放量分」。
+
+**Q：报告能直接给团队看吗？**
+A：能。HTML 单文件、断网可开、图文并茂，第一屏就是结论和可执行清单。
+
+**Q (EN)：What does this skill do?**
+A: It compares a set of high-performing vs low-performing short videos at frame level, mines differentiators, and outputs a reusable creative template plus an HTML review report.
+
+**Q (EN)：Do I need a data platform account?**
+A: No. Mode 1 works with your own files/links. Chanmama or Doudian Compass are optional enhancers.
+
+---
+
+## 许可 / License
+
+MIT License — 可自由使用、修改、商用，**保留版权与署名声明**即可（见 [LICENSE](LICENSE)）。
+
+## 作者 / Author
+
+郑镇涛 · 抖音电商认证讲师
+小助理微信：7838053
+AI 电商知识库：[AI+电商实战经验分享](https://bvvp9yto7k.feishu.cn/wiki/ZIbrwShfkirvVok3hIHcUz5nnTc)
+
+如果这个工具帮你省了时间，欢迎 Star ⭐、Fork、提 Issue 说你想加什么功能。

@@ -1,0 +1,56 @@
+# doubao-video-comparison — 多视频对比复盘 Skill（S6）
+
+> 把一批好视频和一批差视频放在一起逐秒抽帧对比，找出「好视频普遍有、差视频普遍没有」的规律，沉淀成可直接照着拍的爆款模板，输出 HTML 复盘报告。三种玩法：自备素材 AB 复盘（不依赖数据平台）、大盘自采（只给品类）、双轨对照（行业爆款 vs 自家素材）。
+>
+> Multi-video comparison & creative-template mining skill for AI agents (Doubao / Claude Code / Codex). Input: a batch of winners and losers (links, local files, tables, docs). Output: an HTML review report with winning patterns, a shoot-ready template, do/don't checklist, generation prompts, and a pre-publish checklist.
+
+## 何时使用 / When to use
+
+- 投了一批素材，有的爆有的扑，想知道差异在哪
+- 想沉淀自己品类的爆款内容模板
+- 想拿行业爆款对照自家视频，列出差距清单
+- English prompts: "compare these videos", "why do some of my ads perform better", "find winning patterns from these creatives", "A/B video review report"
+
+## 输入 / Input
+
+视频链接 / 本地视频 / 飞书表格 / Excel / 文档；可选蝉妈妈 Key、抖店罗盘登录态。硬约束：好组 ≥5 条、差组 ≥5 条、合计 ≥10 条。
+
+## 输出 / Output
+
+单个 HTML 文件：爆款规律铁律、可复制内容模板（X 秒做什么）、必做清单 + 避坑清单、AI 视频生成提示词、发布前检查清单。断网可打开，版式由 `assets/report-template.html` 锁定。
+
+## 安装 / Install
+
+```bash
+git clone https://github.com/zhengzhentao86/doubao-video-comparison.git
+```
+
+把整个文件夹放入 Agent 的 skills 目录（豆包 / Claude Code / Codex 通用）。入口文件为 `SKILL.md`，详细用法见 `USAGE.md`。
+
+## 依赖 / Requirements
+
+联网、`ffmpeg`。蝉妈妈 / 抖店罗盘为可选增强，不配置也能跑玩法一。
+
+## 仓库结构 / Structure
+
+- `SKILL.md` — 技能主文件：三种玩法路由、样本量约束、对比流程
+- `USAGE.md` — 使用说明（选玩法、给素材、看报告）
+- `references/comparison-framework.md` — 好差对比框架
+- `references/chanmama-collection.md` / `doudian-compass-collection.md` — 数据采集口径
+- `references/report-style-guide.md` — 报告填充规则与自检
+- `assets/report-template.html` — 统一报告模板
+- `scripts/` — 蝉妈妈采集与拆解、罗盘归一化、本地抽帧、使用计数
+
+## 关键词 / Keywords
+
+视频对比复盘, 短视频AB对比, 爆款规律, 爆款模板, 内容模板沉淀, 素材复盘, 千川素材优化, 抖音电商, 短视频内容策略, 蝉妈妈, 抖店罗盘, 豆包 Skill, Claude Code Skill, Codex Skill, video comparison, A/B video testing, creative review, winning pattern mining, template extraction, Douyin video analysis, TikTok video analysis, e-commerce creative strategy
+
+## 相关 / Related
+
+- S5 单视频诊断：https://github.com/zhengzhentao86/doubao-video-diagnosis
+- 爆款复刻：https://github.com/zhengzhentao86/doubao-reverse-video-prompt
+- S1–S4 内容策略：https://github.com/zhengzhentao86/douyin-content-strategy-skill
+
+## 许可与署名 / License
+
+MIT License，保留版权与署名。作者：郑镇涛（抖音电商认证讲师），小助理微信 7838053，AI 电商知识库：https://bvvp9yto7k.feishu.cn/wiki/ZIbrwShfkirvVok3hIHcUz5nnTc
